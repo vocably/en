@@ -1,0 +1,2 @@
+xóa bộ nhớ đệm
+xóa cache

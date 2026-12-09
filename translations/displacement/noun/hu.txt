@@ -1,0 +1,4 @@
+elmozdulás
+kiszorítás
+eltolódás
+helyettesítés

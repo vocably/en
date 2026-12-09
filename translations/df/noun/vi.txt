@@ -1,0 +1,2 @@
+lệnh kiểm tra dung lượng ổ đĩa
+bậc tự do

@@ -1,0 +1,4 @@
+tensão
+esforço
+cepa
+estresse

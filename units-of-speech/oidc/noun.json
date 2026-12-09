@@ -1,0 +1,1 @@
+{"transcript":"ˌoʊ.aɪ.diːˈsiː","exists":true,"definitions":["An authentication protocol built on top of OAuth 2.0 that allows clients to verify the identity of an end-user."],"examples":["Our application uses OIDC for secure user authentication."],"lemma":"OIDC","lemmaPos":"noun","synonyms":["OpenID Connect"],"number":"singular","frequency":4,"pluralForm":"OIDCs","source":"OIDC"}

@@ -1,0 +1,3 @@
+modal
+valor modal
+lógica modal

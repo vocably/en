@@ -1,0 +1,2 @@
+cài đặt bằng winget
+cài bằng winget

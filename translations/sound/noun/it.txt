@@ -1,0 +1,3 @@
+suono
+rumore
+tono

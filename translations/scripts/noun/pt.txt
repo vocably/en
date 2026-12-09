@@ -1,0 +1,3 @@
+roteiros
+scripts
+manuscritos

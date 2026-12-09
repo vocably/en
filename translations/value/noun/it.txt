@@ -1,0 +1,3 @@
+valore
+pregio
+costo

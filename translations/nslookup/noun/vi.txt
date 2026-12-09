@@ -1,0 +1,2 @@
+công cụ tra cứu DNS
+lệnh nslookup

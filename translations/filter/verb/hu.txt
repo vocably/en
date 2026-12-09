@@ -1,0 +1,4 @@
+szűr
+átszűr
+kiszűr
+kiválogat

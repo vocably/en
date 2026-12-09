@@ -1,0 +1,5 @@
+moverse
+desplazarse
+circular
+evitar
+sortear

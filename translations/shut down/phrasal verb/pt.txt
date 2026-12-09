@@ -1,0 +1,4 @@
+fechar
+desligar
+encerrar
+parar

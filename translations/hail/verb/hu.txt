@@ -1,0 +1,4 @@
+üdvözöl
+köszönt
+int
+esik

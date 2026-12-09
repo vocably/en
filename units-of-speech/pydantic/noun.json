@@ -1,0 +1,1 @@
+{"transcript":"paɪˈdæntɪk","exists":true,"definitions":["A Python library used for data parsing and validation using Python type hints."],"examples":["We use pydantic for validating API requests.","He wrote a custom pydantic model."],"lemma":"pydantic","lemmaPos":"noun","synonyms":["validator"],"number":"singular","frequency":3,"pluralForm":"pydantics","source":"pydantic"}

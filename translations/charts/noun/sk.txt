@@ -1,0 +1,4 @@
+grafy
+mapy
+tabuľky
+rebríčky

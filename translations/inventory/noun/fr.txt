@@ -1,0 +1,3 @@
+inventaire
+stock
+répertoire

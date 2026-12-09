@@ -1,0 +1,2 @@
+BIOS
+sistema básico de entrada e saída

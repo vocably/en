@@ -1,0 +1,3 @@
+centro
+núcleo
+pívot

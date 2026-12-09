@@ -1,0 +1,2 @@
+Tệp DDL
+Tệp ngôn ngữ định nghĩa dữ liệu

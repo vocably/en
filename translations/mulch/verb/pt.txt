@@ -1,0 +1,2 @@
+cobrir com cobertura morta
+acolchoar

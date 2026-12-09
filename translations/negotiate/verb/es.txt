@@ -1,0 +1,3 @@
+negociar
+salvar
+librar

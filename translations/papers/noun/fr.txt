@@ -1,0 +1,3 @@
+journaux
+articles
+documents

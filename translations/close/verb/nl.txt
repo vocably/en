@@ -1,0 +1,4 @@
+sluiten
+dichtmaken
+afsluiten
+beëindigen

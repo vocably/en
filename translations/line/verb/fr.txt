@@ -1,0 +1,5 @@
+aligner
+doubler
+border
+rayer
+renforcer

@@ -1,0 +1,1 @@
+{"transcript":"ˈbʌld.kənˌtɛkst","exists":true,"definitions":["A handle to the location of a widget in the widget tree in Flutter."],"examples":["Pass the BuildContext to the navigator.","The method requires a valid BuildContext."],"lemma":"BuildContext","lemmaPos":"noun","synonyms":["context"],"number":"singular","frequency":3,"pluralForm":"BuildContexts","source":"BuildContext"}

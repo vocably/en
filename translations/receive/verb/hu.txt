@@ -1,0 +1,5 @@
+kap
+vesz
+átvesz
+részesül
+fogad

@@ -1,0 +1,4 @@
+csökkentő
+aprózó
+fokozatosan csökkentő
+visszafejlesztő

@@ -1,0 +1,6 @@
+nyújtás
+ábrázolás
+olvasztás
+fordítás
+visszaadás
+kivitelezés

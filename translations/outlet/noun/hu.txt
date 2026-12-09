@@ -1,0 +1,4 @@
+konnektor
+lefolyó
+levezetés
+üzlet

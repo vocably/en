@@ -1,0 +1,4 @@
+kryt
+obal
+pokrývka
+prikrývka

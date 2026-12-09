@@ -1,0 +1,4 @@
+andador
+pedestre
+caminhante
+tênis de caminhada

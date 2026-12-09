@@ -1,0 +1,4 @@
+conferencia
+congreso
+reunión
+liga

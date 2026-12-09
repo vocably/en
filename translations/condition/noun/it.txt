@@ -1,0 +1,3 @@
+condizione
+stato
+requisito

@@ -1,0 +1,4 @@
+falló
+fracasó
+no pudo
+dejó de funcionar

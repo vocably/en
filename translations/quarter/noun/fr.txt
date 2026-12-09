@@ -1,0 +1,5 @@
+quart
+pièce de vingt-cinq cents
+quartier
+trimestre
+logement

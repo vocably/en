@@ -1,0 +1,2 @@
+hàm dưới
+quai hàm

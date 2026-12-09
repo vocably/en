@@ -1,0 +1,2 @@
+regra de Bayes
+teorema de Bayes

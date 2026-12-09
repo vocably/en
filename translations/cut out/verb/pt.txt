@@ -1,0 +1,6 @@
+recortar
+cortar
+eliminar
+excluir
+parar
+servir

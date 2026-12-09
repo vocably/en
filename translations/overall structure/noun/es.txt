@@ -1,0 +1,2 @@
+estructura general
+estructura global

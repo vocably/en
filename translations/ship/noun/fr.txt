@@ -1,0 +1,3 @@
+navire
+bateau
+vaisseau

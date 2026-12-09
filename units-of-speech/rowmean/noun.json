@@ -1,0 +1,1 @@
+{"transcript":"ˈroʊˌmiːn","exists":true,"definitions":["The arithmetic mean of the values in each row of a matrix or data frame."],"examples":["Calculate the rowmean for each subject.","The function returns a vector of rowmeans."],"lemma":"rowmean","lemmaPos":"noun","synonyms":["row average"],"number":"singular","frequency":2,"pluralForm":"rowmeans","source":"rowmean"}

@@ -1,0 +1,4 @@
+támogat
+hátrál
+ment (fájlt)
+feltorlódik

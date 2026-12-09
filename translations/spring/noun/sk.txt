@@ -1,0 +1,4 @@
+jar
+pružina
+prameň
+skok

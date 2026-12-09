@@ -1,0 +1,2 @@
+mã định danh ứng dụng OAuth
+ID khách hàng OAuth

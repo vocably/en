@@ -1,0 +1,3 @@
+symbol zastępczy
+rezerwuar
+zastępca

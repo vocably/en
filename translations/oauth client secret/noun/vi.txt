@@ -1,0 +1,2 @@
+mật khẩu bí mật của ứng dụng oauth
+khóa bí mật oauth

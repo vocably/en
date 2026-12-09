@@ -1,0 +1,3 @@
+die Note
+die Klasse
+der Grad

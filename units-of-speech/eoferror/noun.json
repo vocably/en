@@ -1,0 +1,1 @@
+{"transcript":"ˌiː.oʊˈɛf ˈɜːr.ər","exists":true,"definitions":["An error that occurs when an input function encounters an unexpected end-of-file condition."],"examples":["The script crashed with an EOFError during input reading."],"lemma":"EOFError","lemmaPos":"noun","synonyms":["end-of-file error"],"number":"singular","frequency":2,"pluralForm":"EOFErrors","source":"EOFError"}
